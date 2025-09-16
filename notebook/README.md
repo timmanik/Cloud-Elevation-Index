@@ -186,3 +186,5 @@ python score_services_claude.py \
 
 ### Rate Limiting
 Scripts include automatic rate limiting (1 second between requests) to prevent API throttling.
+
+> **Cost Reference**: The `2025-09-15-15-43-15-claude-3-5.ndjson` scores (623 API calls) cost $3.80 using Claude Sonnet 3.5 on-demand pricing.
